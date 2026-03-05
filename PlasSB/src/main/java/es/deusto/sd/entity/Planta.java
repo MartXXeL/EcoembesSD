@@ -8,7 +8,6 @@ public class Planta {
 
     @Id
     private Long id;
-
     private String nombre;
     private double capacidadTotal;
 
